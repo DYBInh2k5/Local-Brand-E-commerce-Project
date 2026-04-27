@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+.DS_Store
+dist/
+build/
+.next/
+*.log
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
